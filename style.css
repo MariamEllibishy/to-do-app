@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    transition: 0.3s;
+}
+/* Dark Mode */
+body.dark {
+    background: #121212;
+    color: white;
+}
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+/* Dark container */
+body.dark .container {
+    background: #1e1e1e;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+/* Clock style */
+#clock {
+    font-size: 15px;
+    font-weight: bold;
+}
+/* Dark button */
+#darkModeBtn {
+    cursor: pointer;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+/* Input section */
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+/* Button style */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.input-group button {
+    background: #4CAF50;
+    color: white;
+    transition: all .5s ease;
+}
+.input-group button:hover {
+    background: #45a049;
+    transform: scale(1.1);
+}
+/* Task list  */
+ul {
+    list-style: none;
+    margin-top: 20px;
+}
+/* Task item */
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f9f9f9;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
+/* Dark task */
+body.dark li {
+    background: #2a2a2a;
+}
+/* Completed task */
+.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+/* Buttons inside task */
+.actions {
+    display: flex;
+    gap: 5px;
+}
+.complete-btn {
+    background: #2196F3;
+}
+.delete-btn {
+    background: #f44336;
+}

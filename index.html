@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header (title + clock + dark mode) -->
+        <div class="header">
+            <h2>To-Do List</h2>
+            <div id="clock"></div>
+            <button id="darkModeBtn">🌙</button>
+        </div>
+        <!-- Input + button(add) -->
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <button onclick="addTask()">Add</button>
+        </div>
+        <!-- Task List -->
+        <ul id="taskList"></ul>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
